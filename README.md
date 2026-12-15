@@ -2,7 +2,7 @@
 
 **Capture a sandbox payment once, even after a retry. Inspect the balanced ledger entries for each capture and refund.**
 
-[Run locally](#run-locally) · [Checkout logic](product.py) · [API tests](tests/test_api.py) · [Payment guarantees](#payment-guarantees)
+[**Interactive walkthrough**](https://mudityaraghav.vercel.app/lab/index.html?project=pay) · [Run locally](#run-locally) · [Checkout logic](product.py) · [API tests](tests/test_api.py) · [Payment guarantees](#payment-guarantees)
 
 ## Try it locally
 
