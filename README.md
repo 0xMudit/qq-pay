@@ -1,8 +1,12 @@
-# QQ Pay
+# QQ Pay · Sandbox checkout
 
-A usable sandbox merchant workspace for shareable checkouts, repeat-safe captures, partial and full refunds, and an auditable balanced ledger.
+**Capture a sandbox payment once, even after a retry. Inspect the balanced ledger entries for each capture and refund.**
 
-[Open the beta](https://qq-pay.vercel.app) · [API reference](https://qq-pay.vercel.app/docs) · [Engineering lab](https://qq-pay.vercel.app/lab) · [Issues](https://github.com/0xMudit/qq-pay/issues)
+[Run locally](#run-locally) · [Checkout logic](product.py) · [API tests](tests/test_api.py) · [Payment guarantees](#payment-guarantees)
+
+## Try it locally
+
+Create a checkout, capture it twice with the same key and inspect the ledger. A retry should leave one pair of entries. Issue a refund to see the reversal.
 
 **v0.3.0-beta.1** · FastAPI · PostgreSQL / Supabase · Vercel · MIT
 
